@@ -1,0 +1,10 @@
+minimumReleaseAgeExclude:
+  - "@lucid-softworks/oxfmt-config@0.1.1"
+  - "@lucid-softworks/oxlint-config@0.1.0"
+  - "@lucid-softworks/schema-primitives@0.1.0"
+  - "@lucid-softworks/tsconfig@0.1.0"
+  - "@lucid-softworks/vitest-config@0.1.1"
+  - "@lucid-softworks/workflow-core@0.1.0"
+  - "@lucid-softworks/workflow-task@0.1.0"
+  - "@lucid-softworks/result@0.1.0"
+  - "@lucid-softworks/schema-core@0.1.0"
